@@ -8,11 +8,16 @@
     ":semanticCommitTypeAll(chore)",
     "default:automergeDigest"
   ],
-  "lockFileMaintenance": { "schedule": ["at any time"] },
+  "lockFileMaintenance": {
+    "description": "A lock file has no release date, so Renovate would wait forever. .cargo/config.toml makes cargo wait instead.",
+    "schedule": ["at any time"],
+    "minimumReleaseAge": null,
+    "automerge": true
+  },
   "labels": ["dependencies"],
   "assignees": ["@lenucksi"],
   "timezone": "Europe/Berlin",
-  "minimumReleaseAge": "3 days",
+  "minimumReleaseAge": "36 hours",
   "platformAutomerge": true,
   "packageRules": [
     {
